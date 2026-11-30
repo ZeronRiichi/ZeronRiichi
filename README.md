@@ -14,10 +14,10 @@ Here are some ideas to get you started:
 -->
 ![My GitHub Banner Profile](./profile.png)
 Actually, Zeron Riichi isn't my real name. My friends usually call me 'DG'. But whatever.
-I'm a vocational high school student majoring in Software Engineering. I like experimenting and making small projects. 
-The programming language I'm quite proficient in is Python. Other languages I'm currently learning are C, C++, and Kotlin. 
-
-**Indonesia**
+I'm Indonesian, a vocational high school student majoring in Software Engineering. I like experimenting and making small projects. 
+The programming language I'm quite proficient in is Python. Other languages I'm currently learning include C, C++, and Kotlin.
+---
+*Indonesian*
 Sebenarnya, Zeron Riichi bukanlah nama asliku. Teman-temanku biasanya memanggilku 'DG'. Tapi terserahlah. 
-Aku adalah siswa SMK jurusan Rekayasa Perangkat Lunak. Aku suka bereksperimen serta membuat projek kecil. 
-Bahasa pemrograman yang cukup ku kuasai adalah Python. Dan bahasa lainnya yang sedang ku pelajari adalah C, C++, dan Kotlin.
+Aku adalah orang Indonesia, siswa SMK jurusan Rekayasa Perangkat Lunak. Aku suka bereksperimen serta membuat projek kecil. 
+Bahasa pemrograman yang lumayan aku kuasai adalah Python. Dan bahasa lainnya yang sedang ku pelajari adalah C, C++, dan Kotlin.
