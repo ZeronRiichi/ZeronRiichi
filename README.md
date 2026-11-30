@@ -3,7 +3,7 @@
 
 --><p align="center">
   <img src="./profile.png" width="100%">
-</p>👋 About Me
+</p>###About Me
 
 Actually, Zeron Riichi isn't my real name. My friends usually call me 'DG'. But whatever.
 
@@ -20,7 +20,7 @@ The programming language I'm quite proficient in is Python. Other languages I'm 
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
 </p>---
 
-🇮🇩 Indonesian
+###Indonesian
 
 Sebenarnya, Zeron Riichi bukanlah nama asliku. Teman-temanku biasanya memanggilku 'DG'. Tapi terserahlah.
 
