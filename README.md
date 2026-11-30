@@ -18,6 +18,6 @@ I'm a vocational high school student majoring in Software Engineering. I like ex
 The programming language I'm quite proficient in is Python. Other languages I'm currently learning are C, C++, and Kotlin. 
 
 **Indonesia**
-*Sebenarnya, Zeron Riichi bukanlah nama asliku. Teman-temanku biasanya memanggilku 'DG'. Tapi terserahlah. 
+Sebenarnya, Zeron Riichi bukanlah nama asliku. Teman-temanku biasanya memanggilku 'DG'. Tapi terserahlah. 
 Aku adalah siswa SMK jurusan Rekayasa Perangkat Lunak. Aku suka bereksperimen serta membuat projek kecil. 
-Bahasa pemrograman yang cukup ku kuasai adalah Python. Dan bahasa lainnya yang sedang ku pelajari adalah C, C++, dan Kotlin.*
+Bahasa pemrograman yang cukup ku kuasai adalah Python. Dan bahasa lainnya yang sedang ku pelajari adalah C, C++, dan Kotlin.
