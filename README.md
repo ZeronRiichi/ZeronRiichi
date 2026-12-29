@@ -2,7 +2,7 @@
   <img src="./profile.png" width="100%">
 </p>
 
-##About Me
+### About Me
 
 Actually, Zeron Riichi isn't my real name. My friends usually call me 'DG'. But whatever.
 
@@ -10,7 +10,9 @@ I'm Indonesian, a vocational high school student majoring in Software Engineerin
 
 The programming language I'm quite proficient in is Python. Other languages I'm currently learning include C, C++, and Kotlin.
 
-###Languages
+Besides programming, I also enjoy drawing pixel art, such as basic sprites, items, and landscapes/environments. However, I'm still not very skilled at creating and animating human characters. 
+
+### Languages
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
@@ -27,10 +29,12 @@ The programming language I'm quite proficient in is Python. Other languages I'm 
 
 ---
 
-###Indonesian
+#### Indonesian
 
 Sebenarnya, Zeron Riichi bukanlah nama asliku. Teman-temanku biasanya memanggilku 'DG'. Tapi terserahlah.
 
 Aku adalah orang Indonesia, siswa SMK jurusan Rekayasa Perangkat Lunak. Aku suka bereksperimen serta membuat projek kecil.
 
 Bahasa pemrograman yang lumayan aku kuasai adalah Python. Dan bahasa lainnya yang sedang ku pelajari adalah C, C++, dan Kotlin.
+
+Selain pemrograman, aku juga suka menggambar seni pixel, seperti sprite dasar, item, dan alam/lingkungan. Namun masih belum mahir dalam membuat karakter manusia dan menganimasikannya. 
