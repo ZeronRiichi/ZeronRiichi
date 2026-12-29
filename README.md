@@ -22,11 +22,12 @@ Besides programming, I also enjoy drawing pixel art, such as basic sprites, item
 </p>
 
 
+
 ### GitHub Stats
 
 <p align="left">
-  <img src="https://github-stats-extended.vercel.app/api?username=ZeronRiichi&show_icons=true&bg_color=0D1117&title_color=00FFFF&text_color=C5D1DE&icon_color=00E5FF&border_color=00FFFF&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ZeronRiichi&layout=compact&bg_color=0D1117&title_color=00FFFF&text_color=C5D1DE&icon_color=00E5FF&border_color=00FFFF&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ZeronRiichi&show_icons=true&bg_color=080C10&title_color=00BFFF&text_color=B8C7D9&icon_color=00FFFF&border_color=123746&hide_border=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ZeronRiichi&layout=compact&bg_color=080C10&title_color=00BFFF&text_color=B8C7D9&icon_color=00FFFF&border_color=123746&hide_border=true" alt="Top Languages" height="165" />
 </p>
 
 ---
