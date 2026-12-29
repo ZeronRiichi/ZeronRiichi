@@ -28,3 +28,11 @@ Sebenarnya, Zeron Riichi bukanlah nama asliku. Teman-temanku biasanya memanggilk
 Aku adalah orang Indonesia, siswa SMK jurusan Rekayasa Perangkat Lunak. Aku suka bereksperimen serta membuat projek kecil.
 
 Bahasa pemrograman yang lumayan aku kuasai adalah Python. Dan bahasa lainnya yang sedang ku pelajari adalah C, C++, dan Kotlin.
+
+---
+
+### GitHub Stats
+<p align="left">
+  <img src="https://github-stats-extended.vercel.app/api?username=ZeronRiichi&show_icons=true&theme=tokyonight&hide_border=true" alt="ZeronRiichi's GitHub Stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ZeronRiichi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+</p>
