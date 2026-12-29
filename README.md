@@ -29,7 +29,7 @@ Besides programming, I also enjoy drawing pixel art, such as basic sprites, item
 
 ---
 
-#### Indonesian
+### Indonesian
 
 Sebenarnya, Zeron Riichi bukanlah nama asliku. Teman-temanku biasanya memanggilku 'DG'. Tapi terserahlah.
 
