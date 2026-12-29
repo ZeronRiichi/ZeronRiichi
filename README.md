@@ -19,8 +19,6 @@ The programming language I'm quite proficient in is Python. Other languages I'm 
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
 </p>
 
----
-
 ### GitHub Stats
 <p align="left">
   <img src="https://github-stats-extended.vercel.app/api?username=ZeronRiichi&show_icons=true&theme=tokyonight&hide_border=true" alt="ZeronRiichi's GitHub Stats" height="165" />
