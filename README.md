@@ -2,7 +2,7 @@
   <img src="./profile.png" width="100%">
 </p>
 
-**About Me**
+##About Me
 
 Actually, Zeron Riichi isn't my real name. My friends usually call me 'DG'. But whatever.
 
@@ -10,7 +10,7 @@ I'm Indonesian, a vocational high school student majoring in Software Engineerin
 
 The programming language I'm quite proficient in is Python. Other languages I'm currently learning include C, C++, and Kotlin.
 
-**Languages**
+###Languages
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
@@ -21,18 +21,18 @@ The programming language I'm quite proficient in is Python. Other languages I'm 
 
 ---
 
-**Indonesian**
+### GitHub Stats
+<p align="left">
+  <img src="https://github-stats-extended.vercel.app/api?username=ZeronRiichi&show_icons=true&theme=tokyonight&hide_border=true" alt="ZeronRiichi's GitHub Stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ZeronRiichi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+</p>
+
+---
+
+###Indonesian
 
 Sebenarnya, Zeron Riichi bukanlah nama asliku. Teman-temanku biasanya memanggilku 'DG'. Tapi terserahlah.
 
 Aku adalah orang Indonesia, siswa SMK jurusan Rekayasa Perangkat Lunak. Aku suka bereksperimen serta membuat projek kecil.
 
 Bahasa pemrograman yang lumayan aku kuasai adalah Python. Dan bahasa lainnya yang sedang ku pelajari adalah C, C++, dan Kotlin.
-
----
-
-### GitHub Stats
-<p align="left">
-  <img src="https://github-stats-extended.vercel.app/api?username=ZeronRiichi&show_icons=true&theme=tokyonight&hide_border=true" alt="ZeronRiichi's GitHub Stats" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ZeronRiichi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</p>
