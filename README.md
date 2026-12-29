@@ -21,10 +21,12 @@ Besides programming, I also enjoy drawing pixel art, such as basic sprites, item
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
 </p>
 
+
 ### GitHub Stats
+
 <p align="left">
-  <img src="https://github-stats-extended.vercel.app/api?username=ZeronRiichi&show_icons=true&theme=tokyonight&hide_border=true" alt="ZeronRiichi's GitHub Stats" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ZeronRiichi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ZeronRiichi&show_icons=true&bg_color=0D1117&title_color=00FFFF&text_color=C5D1DE&icon_color=00E5FF&border_color=00FFFF&hide_border=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ZeronRiichi&layout=compact&bg_color=0D1117&title_color=00FFFF&text_color=C5D1DE&icon_color=00E5FF&border_color=00FFFF&hide_border=true" alt="Top Languages" height="165" />
 </p>
 
 ---
